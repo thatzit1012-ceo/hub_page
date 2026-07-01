@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>THATZIT — 프로젝트 바로가기</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --canvas:#181818; --card:#1e1e1e; --card-hover:#242424;
+    --hairline:#303030; --hairline-soft:#3a3a3a;
+    --ink:#ffffff; --body:#a2a2a2; --muted:#6b6b6b;
+    --primary:#da291c; --primary-soft:#f0a89f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{
+    background:var(--canvas);color:var(--body);
+    font-family:'Pretendard Variable','Pretendard','Apple SD Gothic Neo',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.5;
+  }
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+
+  /* header */
+  header{border-bottom:1px solid var(--hairline)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:15px;font-weight:700;letter-spacing:.14em}
+  .brand .mark{width:14px;height:14px;background:var(--primary)}
+  .navtag{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+
+  /* hero */
+  .hero{padding:88px 0 56px}
+  .kicker{color:var(--primary);font-size:13px;font-weight:600;letter-spacing:.12em;margin-bottom:18px}
+  .hero h1{color:var(--ink);font-size:52px;font-weight:500;line-height:1.14;letter-spacing:-.02em}
+  .hero h1 .accent{color:var(--primary)}
+  .hero p{color:var(--body);font-size:18px;line-height:1.6;margin-top:22px;max-width:680px}
+  .hero p b{color:var(--ink);font-weight:600}
+  .rule{width:60px;height:2px;background:var(--primary);margin:28px 0 0}
+
+  /* section */
+  section{padding:26px 0 30px}
+  .sechead{display:flex;align-items:baseline;gap:14px;padding-bottom:18px;
+    border-bottom:1px solid var(--hairline);margin-bottom:26px}
+  .sechead .sn{color:var(--primary);font-size:13px;font-weight:700;letter-spacing:.1em}
+  .sechead h2{color:var(--ink);font-size:21px;font-weight:500;letter-spacing:-.01em}
+  .sechead .cnt{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.08em;margin-left:auto}
+
+  /* grid + cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+  .card{position:relative;display:flex;flex-direction:column;background:var(--card);
+    border:1px solid var(--hairline);padding:26px 26px 24px;text-decoration:none;
+    transition:border-color .18s ease,background .18s ease,transform .18s ease}
+  .card:hover{border-color:var(--primary);background:var(--card-hover);transform:translateY(-2px)}
+  .card .no{color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.14em;margin-bottom:16px}
+  .card:hover .no{color:var(--primary)}
+  .card h3{color:var(--ink);font-size:20px;font-weight:600;letter-spacing:-.01em;margin-bottom:10px}
+  .card p{color:var(--body);font-size:14px;line-height:1.55;flex:1;margin-bottom:22px}
+  .card .go{display:flex;align-items:center;justify-content:space-between;
+    padding-top:16px;border-top:1px solid var(--hairline)}
+  .card:hover .go{border-color:var(--hairline-soft)}
+  .card .dom{color:var(--muted);font-size:12.5px;letter-spacing:.01em}
+  .card:hover .dom{color:var(--body)}
+  .card .arw{color:var(--muted);font-size:16px;transition:transform .18s ease,color .18s ease}
+  .card:hover .arw{color:var(--primary);transform:translate(3px,-3px)}
+  .card .badge{position:absolute;top:24px;right:24px;font-size:10px;font-weight:700;letter-spacing:.1em;
+    color:var(--primary-soft);border:1px solid var(--primary);padding:3px 8px}
+
+  /* footer */
+  footer{border-top:1px solid var(--hairline);margin-top:44px;padding:34px 0 60px}
+  footer .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+  footer .co{color:var(--ink);font-size:14px;font-weight:600}
+  footer .co span{color:var(--muted);font-weight:400;margin-left:14px}
+  footer .cr{color:var(--muted);font-size:12px;letter-spacing:.03em}
+
+  @media (max-width:720px){
+    .hero{padding:60px 0 40px}
+    .hero h1{font-size:36px}
+    .hero p{font-size:16px}
+    .grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <div class="brand"><span class="mark"></span>THATZIT</div>
+      <div class="navtag">Project Hub</div>
+    </div>
+  </header>
+
+  <div class="wrap">
+
+    <div class="hero">
+      <div class="kicker">댓츠잇소프트 · PROJECT HUB</div>
+      <h1>흩어진 페이지를<br><span class="accent">한 곳에서</span> 바로가기</h1>
+      <p>스탬프투어 운영·가이드부터 신규 서비스까지 — <b>모든 프로젝트 링크를 한 페이지</b>에 모았습니다.
+        아래 카드를 눌러 바로 이동하세요.</p>
+      <div class="rule"></div>
+    </div>
+
+    <!-- 그룹 1 -->
+    <section>
+      <div class="sechead">
+        <span class="sn">01</span>
+        <h2>스탬프투어 운영 · 가이드</h2>
+        <span class="cnt">3 PAGES</span>
+      </div>
+      <div class="grid">
+
+        <a class="card" href="https://receipt-certificate-event.vercel.app/" target="_blank" rel="noopener">
+          <span class="badge">제안</span>
+          <div class="no">01</div>
+          <h3>영수증 이벤트</h3>
+          <p>모바일 소비 인증 이벤트 운영 방안. AI 영수증 자동 판독·검증으로 지역 상권 활성화(소비 촉진)에 기여하는 제안서.</p>
+          <div class="go"><span class="dom">receipt-certificate-event.vercel.app</span><span class="arw">↗</span></div>
+        </a>
+
+        <a class="card" href="https://stamptour-contents-input-guide.vercel.app/" target="_blank" rel="noopener">
+          <div class="no">02</div>
+          <h3>스탬프투어 콘텐츠 입력 가이드</h3>
+          <p>스탬프투어 콘텐츠 입력 폼을 쉽게 작성하도록 돕는 고객용 안내 페이지.</p>
+          <div class="go"><span class="dom">stamptour-contents-input-guide.vercel.app</span><span class="arw">↗</span></div>
+        </a>
+
+        <a class="card" href="https://festivalstamp-contents-input-guide.vercel.app/" target="_blank" rel="noopener">
+          <div class="no">03</div>
+          <h3>축제스탬프투어 콘텐츠 입력 가이드</h3>
+          <p>축제 스탬프투어 콘텐츠 입력 폼 작성 안내. 담당자가 항목을 정확히 채우도록 돕는 가이드.</p>
+          <div class="go"><span class="dom">festivalstamp-contents-input-guide.vercel.app</span><span class="arw">↗</span></div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- 그룹 2 -->
+    <section>
+      <div class="sechead">
+        <span class="sn">02</span>
+        <h2>신규 서비스 · 컨셉</h2>
+        <span class="cnt">4 PAGES</span>
+      </div>
+      <div class="grid">
+
+        <a class="card" href="https://brandbuildingcardgame.vercel.app/" target="_blank" rel="noopener">
+          <div class="no">04</div>
+          <h3>브랜드 빌딩 카드게임</h3>
+          <p>관광지에서 럭키 드로우로 브랜드 알파벳 카드를 모아 광고주 브랜드명을 완성하는 게이미파이드 광고 플랫폼.</p>
+          <div class="go"><span class="dom">brandbuildingcardgame.vercel.app</span><span class="arw">↗</span></div>
+        </a>
+
+        <a class="card" href="https://motto-black.vercel.app/" target="_blank" rel="noopener">
+          <div class="no">05</div>
+          <h3>motto</h3>
+          <p>모바일(mobile) + 로또(lotto). 예고편을 보고 사람들이 가장 좋아할 조합을 맞히면 상금을 나누는 광고 게임.</p>
+          <div class="go"><span class="dom">motto-black.vercel.app</span><span class="arw">↗</span></div>
+        </a>
+
+        <a class="card" href="https://sabini.app" target="_blank" rel="noopener">
+          <div class="no">06</div>
+          <h3>SABINI</h3>
+          <p>실시간 스티커 기반 투표 모바일 플랫폼. 지역·현장에서 즉석 여론을 모으는 참여형 서비스.</p>
+          <div class="go"><span class="dom">sabini.app</span><span class="arw">↗</span></div>
+        </a>
+
+        <a class="card" href="https://www.cinderellachat.com/" target="_blank" rel="noopener">
+          <div class="no">07</div>
+          <h3>신데렐라 채팅</h3>
+          <p>매일 새로 만나는 익명 채팅 플랫폼.</p>
+          <div class="go"><span class="dom">cinderellachat.com</span><span class="arw">↗</span></div>
+        </a>
+
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <div class="co">댓츠잇소프트 주식회사<span>1551-0901 · thatzit1012@gmail.com · stamptour.app</span></div>
+      <div class="cr">ⓒ 2026. THATZIT. All rights reserved.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
