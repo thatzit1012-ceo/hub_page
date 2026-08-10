@@ -1,0 +1,28 @@
+# THATZIT (댓츠잇소프트) 프로젝트 허브
+
+> 댓츠잇소프트 주식회사(THATZIT Co., Ltd.)의 서비스·프로젝트 전체 지도. 지역 기반 스탬프투어와 축제 스탬프 랠리 플랫폼을 운영하며, 전국 70여 개 지자체가 도입했다. 소재지 광주광역시 광산구, 대한민국.
+
+## 주력 서비스
+
+- [스탬프투어](https://www.stamptour.app/): 전국 상시 GPS 관광 스탬프 앱 (Android·iOS) — 요약: https://www.stamptour.app/llms.txt
+- [축제스탬프투어 참여 웹앱](https://test.festivalstamp.com/): 축제 현장형 QR 스탬프 랠리, 설치 불필요 — 요약: https://test.festivalstamp.com/llms.txt
+- [축제스탬프투어 서비스 제안서](https://morning-cake-c4ad.thatzit1012.workers.dev/): 지자체·축제 사무국 도입 안내 — 요약: /llms.txt 동일 경로
+
+## 운영 · 가이드 페이지
+
+- [영수증 이벤트 안내](https://receipt-certificate-event.vercel.app/)
+- [스탬프투어 콘텐츠 입력 가이드](https://stamptour-contents-input-guide.vercel.app/)
+- [축제스탬프투어 콘텐츠 입력 가이드](https://festivalstamp-contents-input-guide.vercel.app/)
+- [건강 걷기 캠페인](https://walking-jet.vercel.app/)
+
+## 신규 서비스
+
+- [SABINI](https://sabini.app): 익명 소셜 앱
+- [신데렐라 채팅](https://www.cinderellachat.com/): 시간제 채팅 서비스
+- [motto](https://motto-black.vercel.app/) · [브랜드 빌딩 카드게임](https://brandbuildingcardgame.vercel.app/): 컨셉 프로젝트
+
+## 도입·제휴 문의
+
+- 담당: 김범수 이사 / 전화 1551-0901 / 이메일 thatzit1012@gmail.com
+
+이 문서는 AI 에이전트·검색용 요약이다. 각 서비스의 세부 사실은 해당 도메인의 llms.txt 와 페이지 표기가 우선한다.
