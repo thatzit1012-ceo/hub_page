@@ -6,7 +6,7 @@
 
 - [스탬프투어](https://www.stamptour.app/): 전국 상시 GPS 관광 스탬프 앱 (Android·iOS) — 요약: https://www.stamptour.app/llms.txt
 - [축제스탬프투어 참여 웹앱](https://test.festivalstamp.com/): 축제 현장형 QR 스탬프 랠리, 설치 불필요 — 요약: https://test.festivalstamp.com/llms.txt
-- [축제스탬프투어 서비스 제안서](https://morning-cake-c4ad.thatzit1012.workers.dev/): 지자체·축제 사무국 도입 안내 — 요약: /llms.txt 동일 경로
+- [축제스탬프투어 서비스 제안서](https://www.festivalstamp.com/proposal): 지자체·축제 사무국 도입 안내 (스탬프북 포함)
 
 ## 운영 · 가이드 페이지
 
